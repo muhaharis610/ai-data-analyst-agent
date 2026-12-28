@@ -1,0 +1,361 @@
+order_id,order_date,customer,city,product,category,channel,quantity,unit_price,revenue
+1,2026-12-09,Customer 032,Birmingham,Wireless Mouse,Accessories,Website,1,30,30
+2,2026-11-24,Customer 070,Glasgow,Mechanical Keyboard,Accessories,Website,1,85,85
+3,2026-01-01,Customer 012,London,Ring Light,Video,Website,4,40,160
+4,2026-10-01,Customer 072,London,USB-C Hub,Accessories,Website,5,55,275
+5,2026-04-15,Customer 076,Glasgow,Webcam,Video,Amazon,4,70,280
+6,2026-12-14,Customer 044,Birmingham,Laptop Stand,Accessories,Amazon,2,45,90
+7,2026-06-04,Customer 012,London,Mechanical Keyboard,Accessories,Amazon,2,85,170
+8,2026-06-20,Customer 034,Glasgow,Wireless Mouse,Accessories,Website,3,30,90
+9,2026-02-13,Customer 011,Bristol,Fitness Tracker,Wearables,Retail Partner,5,65,325
+10,2026-06-19,Customer 025,Manchester,Noise Cancelling Headphones,Audio,Retail Partner,5,120,600
+11,2026-11-08,Customer 038,Birmingham,Wireless Mouse,Accessories,Website,1,30,30
+12,2026-07-09,Customer 059,Bristol,USB-C Hub,Accessories,Retail Partner,1,55,55
+13,2026-06-12,Customer 027,Leeds,Bluetooth Speaker,Audio,Retail Partner,2,75,150
+14,2026-10-21,Customer 022,Glasgow,Noise Cancelling Headphones,Audio,Retail Partner,1,120,120
+15,2026-08-13,Customer 035,Bristol,USB-C Hub,Accessories,Retail Partner,2,55,110
+16,2026-11-11,Customer 008,Birmingham,Webcam,Video,Website,2,70,140
+17,2026-07-09,Customer 009,Leeds,Laptop Stand,Accessories,Website,3,45,135
+18,2026-04-21,Customer 064,Glasgow,Ring Light,Video,Amazon,3,40,120
+19,2026-05-05,Customer 032,Birmingham,Fitness Tracker,Wearables,Retail Partner,2,65,130
+20,2026-05-24,Customer 075,Leeds,Webcam,Video,Amazon,5,70,350
+21,2026-06-08,Customer 018,London,Ring Light,Video,Retail Partner,4,40,160
+22,2026-01-28,Customer 015,Leeds,Fitness Tracker,Wearables,Website,1,65,65
+23,2026-10-03,Customer 050,Birmingham,Mechanical Keyboard,Accessories,Amazon,4,85,340
+24,2026-09-09,Customer 071,Bristol,Ring Light,Video,Website,4,40,160
+25,2026-05-25,Customer 044,Birmingham,Wireless Mouse,Accessories,Website,5,30,150
+26,2026-03-15,Customer 001,Manchester,Noise Cancelling Headphones,Audio,Retail Partner,4,120,480
+27,2026-03-17,Customer 014,Birmingham,Noise Cancelling Headphones,Audio,Retail Partner,5,120,600
+28,2026-10-07,Customer 020,Birmingham,Noise Cancelling Headphones,Audio,Amazon,5,120,600
+29,2026-09-01,Customer 077,Bristol,Mechanical Keyboard,Accessories,Amazon,5,85,425
+30,2026-02-12,Customer 040,Glasgow,Fitness Tracker,Wearables,Website,1,65,65
+31,2026-10-03,Customer 011,Bristol,Laptop Stand,Accessories,Retail Partner,2,45,90
+32,2026-09-25,Customer 017,Bristol,Fitness Tracker,Wearables,Website,1,65,65
+33,2026-03-09,Customer 068,Birmingham,Fitness Tracker,Wearables,Retail Partner,5,65,325
+34,2026-09-25,Customer 026,Birmingham,Smart Watch,Wearables,Retail Partner,2,150,300
+35,2026-11-21,Customer 048,London,Noise Cancelling Headphones,Audio,Amazon,4,120,480
+36,2026-02-08,Customer 029,Bristol,Webcam,Video,Website,4,70,280
+37,2026-10-18,Customer 030,London,Bluetooth Speaker,Audio,Retail Partner,1,75,75
+38,2026-02-23,Customer 008,Birmingham,USB-C Hub,Accessories,Website,1,55,55
+39,2026-06-03,Customer 066,London,Wireless Mouse,Accessories,Website,1,30,30
+40,2026-04-18,Customer 017,Bristol,Noise Cancelling Headphones,Audio,Retail Partner,4,120,480
+41,2026-08-08,Customer 061,Manchester,Ring Light,Video,Amazon,5,40,200
+42,2026-02-22,Customer 056,Birmingham,USB-C Hub,Accessories,Amazon,1,55,55
+43,2026-08-28,Customer 007,Manchester,Smart Watch,Wearables,Retail Partner,4,150,600
+44,2026-07-24,Customer 044,Birmingham,Wireless Mouse,Accessories,Website,1,30,30
+45,2026-04-18,Customer 058,Glasgow,USB-C Hub,Accessories,Website,2,55,110
+46,2026-05-15,Customer 032,Birmingham,Smart Watch,Wearables,Website,2,150,300
+47,2026-02-02,Customer 070,Glasgow,Fitness Tracker,Wearables,Website,5,65,325
+48,2026-03-14,Customer 063,Leeds,Wireless Mouse,Accessories,Amazon,2,30,60
+49,2026-01-06,Customer 049,Manchester,USB-C Hub,Accessories,Website,4,55,220
+50,2026-08-10,Customer 055,Manchester,Smart Watch,Wearables,Retail Partner,3,150,450
+51,2026-03-07,Customer 038,Birmingham,Webcam,Video,Website,4,70,280
+52,2026-12-18,Customer 008,Birmingham,Laptop Stand,Accessories,Retail Partner,5,45,225
+53,2026-01-19,Customer 062,Birmingham,Bluetooth Speaker,Audio,Retail Partner,1,75,75
+54,2026-01-17,Customer 011,Bristol,Webcam,Video,Website,2,70,140
+55,2026-02-22,Customer 031,Manchester,Wireless Mouse,Accessories,Amazon,5,30,150
+56,2026-04-19,Customer 077,Bristol,Wireless Mouse,Accessories,Website,5,30,150
+57,2026-07-22,Customer 075,Leeds,Ring Light,Video,Retail Partner,1,40,40
+58,2026-05-07,Customer 041,Bristol,Webcam,Video,Website,3,70,210
+59,2026-03-22,Customer 039,Leeds,Noise Cancelling Headphones,Audio,Amazon,4,120,480
+60,2026-01-15,Customer 080,Birmingham,Bluetooth Speaker,Audio,Retail Partner,1,75,75
+61,2026-09-07,Customer 065,Bristol,Wireless Mouse,Accessories,Amazon,1,30,30
+62,2026-02-08,Customer 048,London,Mechanical Keyboard,Accessories,Amazon,3,85,255
+63,2026-09-23,Customer 039,Leeds,Mechanical Keyboard,Accessories,Retail Partner,4,85,340
+64,2026-11-27,Customer 071,Bristol,Webcam,Video,Amazon,1,70,70
+65,2026-05-04,Customer 014,Birmingham,Wireless Mouse,Accessories,Retail Partner,2,30,60
+66,2026-05-10,Customer 078,London,Webcam,Video,Website,2,70,140
+67,2026-11-21,Customer 034,Glasgow,Bluetooth Speaker,Audio,Retail Partner,2,75,150
+68,2026-01-03,Customer 055,Manchester,Fitness Tracker,Wearables,Amazon,3,65,195
+69,2026-06-25,Customer 017,Bristol,Laptop Stand,Accessories,Retail Partner,1,45,45
+70,2026-12-15,Customer 071,Bristol,Noise Cancelling Headphones,Audio,Retail Partner,2,120,240
+71,2026-01-04,Customer 010,Glasgow,Smart Watch,Wearables,Retail Partner,5,150,750
+72,2026-01-27,Customer 048,London,Mechanical Keyboard,Accessories,Retail Partner,5,85,425
+73,2026-07-05,Customer 006,London,Webcam,Video,Amazon,2,70,140
+74,2026-06-07,Customer 032,Birmingham,Bluetooth Speaker,Audio,Retail Partner,1,75,75
+75,2026-09-28,Customer 053,Bristol,Wireless Mouse,Accessories,Retail Partner,3,30,90
+76,2026-03-26,Customer 023,Bristol,Mechanical Keyboard,Accessories,Amazon,2,85,170
+77,2026-12-11,Customer 053,Bristol,Laptop Stand,Accessories,Retail Partner,2,45,90
+78,2026-03-26,Customer 014,Birmingham,USB-C Hub,Accessories,Amazon,3,55,165
+79,2026-04-07,Customer 059,Bristol,Laptop Stand,Accessories,Amazon,4,45,180
+80,2026-04-01,Customer 025,Manchester,Noise Cancelling Headphones,Audio,Amazon,2,120,240
+81,2026-02-25,Customer 036,London,Bluetooth Speaker,Audio,Amazon,3,75,225
+82,2026-11-27,Customer 069,Leeds,Webcam,Video,Amazon,4,70,280
+83,2026-05-06,Customer 075,Leeds,Laptop Stand,Accessories,Amazon,1,45,45
+84,2026-10-14,Customer 045,Leeds,Laptop Stand,Accessories,Retail Partner,1,45,45
+85,2026-10-17,Customer 015,Leeds,Bluetooth Speaker,Audio,Amazon,4,75,300
+86,2026-05-02,Customer 056,Birmingham,Ring Light,Video,Website,2,40,80
+87,2026-11-24,Customer 026,Birmingham,Webcam,Video,Amazon,5,70,350
+88,2026-11-11,Customer 080,Birmingham,Smart Watch,Wearables,Amazon,1,150,150
+89,2026-09-10,Customer 053,Bristol,Wireless Mouse,Accessories,Amazon,3,30,90
+90,2026-09-05,Customer 025,Manchester,Smart Watch,Wearables,Amazon,3,150,450
+91,2026-10-19,Customer 039,Leeds,Smart Watch,Wearables,Amazon,2,150,300
+92,2026-05-10,Customer 027,Leeds,Webcam,Video,Amazon,1,70,70
+93,2026-11-11,Customer 060,London,Ring Light,Video,Amazon,5,40,200
+94,2026-09-16,Customer 022,Glasgow,Fitness Tracker,Wearables,Retail Partner,2,65,130
+95,2026-09-22,Customer 080,Birmingham,Wireless Mouse,Accessories,Amazon,3,30,90
+96,2026-11-10,Customer 029,Bristol,Wireless Mouse,Accessories,Website,2,30,60
+97,2026-01-08,Customer 061,Manchester,Mechanical Keyboard,Accessories,Retail Partner,1,85,85
+98,2026-07-21,Customer 074,Birmingham,Wireless Mouse,Accessories,Website,4,30,120
+99,2026-07-08,Customer 019,Manchester,Smart Watch,Wearables,Retail Partner,4,150,600
+100,2026-07-08,Customer 023,Bristol,Laptop Stand,Accessories,Retail Partner,1,45,45
+101,2026-01-18,Customer 032,Birmingham,Webcam,Video,Website,4,70,280
+102,2026-08-22,Customer 068,Birmingham,Fitness Tracker,Wearables,Retail Partner,2,65,130
+103,2026-08-20,Customer 065,Bristol,Ring Light,Video,Amazon,3,40,120
+104,2026-03-24,Customer 061,Manchester,Webcam,Video,Amazon,4,70,280
+105,2026-11-09,Customer 067,Manchester,Noise Cancelling Headphones,Audio,Amazon,2,120,240
+106,2026-08-03,Customer 037,Manchester,USB-C Hub,Accessories,Website,3,55,165
+107,2026-06-18,Customer 011,Bristol,Noise Cancelling Headphones,Audio,Website,3,120,360
+108,2026-07-23,Customer 020,Birmingham,Mechanical Keyboard,Accessories,Retail Partner,2,85,170
+109,2026-07-14,Customer 043,Manchester,USB-C Hub,Accessories,Retail Partner,1,55,55
+110,2026-01-07,Customer 054,London,Fitness Tracker,Wearables,Amazon,4,65,260
+111,2026-10-13,Customer 062,Birmingham,Ring Light,Video,Website,1,40,40
+112,2026-07-28,Customer 054,London,Bluetooth Speaker,Audio,Retail Partner,3,75,225
+113,2026-04-16,Customer 029,Bristol,Webcam,Video,Amazon,5,70,350
+114,2026-01-13,Customer 044,Birmingham,Smart Watch,Wearables,Retail Partner,4,150,600
+115,2026-08-05,Customer 080,Birmingham,Smart Watch,Wearables,Retail Partner,2,150,300
+116,2026-10-19,Customer 004,Glasgow,Laptop Stand,Accessories,Website,4,45,180
+117,2026-08-06,Customer 007,Manchester,Smart Watch,Wearables,Amazon,2,150,300
+118,2026-04-15,Customer 042,London,Smart Watch,Wearables,Amazon,3,150,450
+119,2026-07-09,Customer 011,Bristol,Smart Watch,Wearables,Amazon,3,150,450
+120,2026-01-12,Customer 029,Bristol,Laptop Stand,Accessories,Retail Partner,5,45,225
+121,2026-01-08,Customer 026,Birmingham,Wireless Mouse,Accessories,Website,1,30,30
+122,2026-04-05,Customer 061,Manchester,Ring Light,Video,Retail Partner,2,40,80
+123,2026-04-15,Customer 033,Leeds,Wireless Mouse,Accessories,Amazon,5,30,150
+124,2026-10-24,Customer 015,Leeds,Mechanical Keyboard,Accessories,Website,5,85,425
+125,2026-10-01,Customer 040,Glasgow,Noise Cancelling Headphones,Audio,Retail Partner,1,120,120
+126,2026-12-07,Customer 010,Glasgow,Smart Watch,Wearables,Retail Partner,4,150,600
+127,2026-12-25,Customer 039,Leeds,USB-C Hub,Accessories,Retail Partner,1,55,55
+128,2026-10-26,Customer 006,London,Ring Light,Video,Amazon,1,40,40
+129,2026-11-12,Customer 009,Leeds,Webcam,Video,Retail Partner,4,70,280
+130,2026-07-27,Customer 063,Leeds,Bluetooth Speaker,Audio,Website,1,75,75
+131,2026-11-27,Customer 059,Bristol,Smart Watch,Wearables,Retail Partner,3,150,450
+132,2026-03-24,Customer 067,Manchester,Mechanical Keyboard,Accessories,Retail Partner,4,85,340
+133,2026-09-25,Customer 062,Birmingham,Noise Cancelling Headphones,Audio,Amazon,5,120,600
+134,2026-05-11,Customer 032,Birmingham,Smart Watch,Wearables,Website,5,150,750
+135,2026-04-25,Customer 060,London,Noise Cancelling Headphones,Audio,Retail Partner,4,120,480
+136,2026-06-01,Customer 064,Glasgow,Ring Light,Video,Amazon,4,40,160
+137,2026-04-12,Customer 034,Glasgow,Mechanical Keyboard,Accessories,Amazon,4,85,340
+138,2026-12-09,Customer 072,London,Noise Cancelling Headphones,Audio,Website,5,120,600
+139,2026-02-08,Customer 053,Bristol,Webcam,Video,Amazon,2,70,140
+140,2026-12-16,Customer 063,Leeds,Webcam,Video,Amazon,2,70,140
+141,2026-05-08,Customer 052,Glasgow,Laptop Stand,Accessories,Retail Partner,1,45,45
+142,2026-11-19,Customer 048,London,USB-C Hub,Accessories,Amazon,3,55,165
+143,2026-06-14,Customer 071,Bristol,Webcam,Video,Amazon,5,70,350
+144,2026-05-10,Customer 033,Leeds,Bluetooth Speaker,Audio,Website,4,75,300
+145,2026-06-04,Customer 069,Leeds,Wireless Mouse,Accessories,Retail Partner,2,30,60
+146,2026-04-24,Customer 062,Birmingham,Mechanical Keyboard,Accessories,Amazon,2,85,170
+147,2026-10-10,Customer 013,Manchester,Ring Light,Video,Website,5,40,200
+148,2026-06-06,Customer 039,Leeds,Noise Cancelling Headphones,Audio,Website,2,120,240
+149,2026-05-02,Customer 007,Manchester,Webcam,Video,Retail Partner,2,70,140
+150,2026-11-28,Customer 063,Leeds,Noise Cancelling Headphones,Audio,Website,2,120,240
+151,2026-05-16,Customer 062,Birmingham,Laptop Stand,Accessories,Amazon,5,45,225
+152,2026-01-09,Customer 062,Birmingham,Bluetooth Speaker,Audio,Website,2,75,150
+153,2026-08-03,Customer 074,Birmingham,Wireless Mouse,Accessories,Retail Partner,4,30,120
+154,2026-03-26,Customer 073,Manchester,Laptop Stand,Accessories,Amazon,2,45,90
+155,2026-02-18,Customer 054,London,Wireless Mouse,Accessories,Retail Partner,2,30,60
+156,2026-04-25,Customer 067,Manchester,Ring Light,Video,Amazon,5,40,200
+157,2026-05-28,Customer 076,Glasgow,Fitness Tracker,Wearables,Amazon,4,65,260
+158,2026-10-02,Customer 079,Manchester,Noise Cancelling Headphones,Audio,Retail Partner,5,120,600
+159,2026-11-07,Customer 034,Glasgow,Wireless Mouse,Accessories,Retail Partner,2,30,60
+160,2026-04-06,Customer 071,Bristol,Wireless Mouse,Accessories,Website,2,30,60
+161,2026-07-15,Customer 077,Bristol,Mechanical Keyboard,Accessories,Amazon,1,85,85
+162,2026-04-10,Customer 037,Manchester,Noise Cancelling Headphones,Audio,Retail Partner,1,120,120
+163,2026-11-08,Customer 034,Glasgow,Fitness Tracker,Wearables,Retail Partner,1,65,65
+164,2026-07-04,Customer 070,Glasgow,Ring Light,Video,Website,2,40,80
+165,2026-03-03,Customer 008,Birmingham,Mechanical Keyboard,Accessories,Website,3,85,255
+166,2026-12-27,Customer 073,Manchester,Noise Cancelling Headphones,Audio,Amazon,5,120,600
+167,2026-08-23,Customer 039,Leeds,Fitness Tracker,Wearables,Retail Partner,1,65,65
+168,2026-09-18,Customer 064,Glasgow,Smart Watch,Wearables,Amazon,3,150,450
+169,2026-01-14,Customer 042,London,Wireless Mouse,Accessories,Retail Partner,5,30,150
+170,2026-02-08,Customer 074,Birmingham,Noise Cancelling Headphones,Audio,Retail Partner,1,120,120
+171,2026-10-02,Customer 023,Bristol,Laptop Stand,Accessories,Amazon,3,45,135
+172,2026-05-06,Customer 075,Leeds,Webcam,Video,Amazon,4,70,280
+173,2026-08-12,Customer 053,Bristol,Fitness Tracker,Wearables,Amazon,1,65,65
+174,2026-03-11,Customer 053,Bristol,Bluetooth Speaker,Audio,Retail Partner,1,75,75
+175,2026-11-13,Customer 071,Bristol,Fitness Tracker,Wearables,Website,3,65,195
+176,2026-06-09,Customer 042,London,Fitness Tracker,Wearables,Website,1,65,65
+177,2026-01-22,Customer 070,Glasgow,Smart Watch,Wearables,Amazon,5,150,750
+178,2026-04-17,Customer 047,Bristol,Smart Watch,Wearables,Retail Partner,1,150,150
+179,2026-01-07,Customer 035,Bristol,Fitness Tracker,Wearables,Retail Partner,4,65,260
+180,2026-08-23,Customer 063,Leeds,Mechanical Keyboard,Accessories,Website,3,85,255
+181,2026-04-23,Customer 021,Leeds,Laptop Stand,Accessories,Amazon,5,45,225
+182,2026-09-14,Customer 012,London,Webcam,Video,Website,1,70,70
+183,2026-02-21,Customer 020,Birmingham,Wireless Mouse,Accessories,Amazon,4,30,120
+184,2026-12-09,Customer 054,London,Noise Cancelling Headphones,Audio,Amazon,5,120,600
+185,2026-08-18,Customer 019,Manchester,Fitness Tracker,Wearables,Amazon,2,65,130
+186,2026-09-24,Customer 018,London,USB-C Hub,Accessories,Website,5,55,275
+187,2026-06-26,Customer 065,Bristol,Noise Cancelling Headphones,Audio,Amazon,4,120,480
+188,2026-12-10,Customer 076,Glasgow,Laptop Stand,Accessories,Retail Partner,3,45,135
+189,2026-08-18,Customer 062,Birmingham,Fitness Tracker,Wearables,Amazon,2,65,130
+190,2026-09-13,Customer 059,Bristol,Bluetooth Speaker,Audio,Amazon,5,75,375
+191,2026-10-13,Customer 030,London,USB-C Hub,Accessories,Amazon,2,55,110
+192,2026-12-16,Customer 049,Manchester,Laptop Stand,Accessories,Amazon,3,45,135
+193,2026-01-05,Customer 065,Bristol,Mechanical Keyboard,Accessories,Retail Partner,4,85,340
+194,2026-08-04,Customer 068,Birmingham,Bluetooth Speaker,Audio,Amazon,1,75,75
+195,2026-07-28,Customer 020,Birmingham,Laptop Stand,Accessories,Website,2,45,90
+196,2026-06-20,Customer 051,Leeds,Fitness Tracker,Wearables,Retail Partner,3,65,195
+197,2026-11-28,Customer 069,Leeds,Wireless Mouse,Accessories,Amazon,3,30,90
+198,2026-09-02,Customer 080,Birmingham,Bluetooth Speaker,Audio,Website,4,75,300
+199,2026-04-24,Customer 012,London,USB-C Hub,Accessories,Amazon,3,55,165
+200,2026-08-06,Customer 039,Leeds,Wireless Mouse,Accessories,Website,1,30,30
+201,2026-01-10,Customer 046,Glasgow,Laptop Stand,Accessories,Amazon,3,45,135
+202,2026-04-17,Customer 053,Bristol,Smart Watch,Wearables,Retail Partner,2,150,300
+203,2026-03-03,Customer 079,Manchester,Mechanical Keyboard,Accessories,Amazon,2,85,170
+204,2026-08-19,Customer 019,Manchester,Ring Light,Video,Website,2,40,80
+205,2026-08-09,Customer 002,Birmingham,Fitness Tracker,Wearables,Amazon,3,65,195
+206,2026-03-03,Customer 057,Leeds,Noise Cancelling Headphones,Audio,Amazon,5,120,600
+207,2026-11-14,Customer 033,Leeds,Ring Light,Video,Amazon,3,40,120
+208,2026-07-28,Customer 062,Birmingham,Noise Cancelling Headphones,Audio,Website,2,120,240
+209,2026-10-12,Customer 074,Birmingham,USB-C Hub,Accessories,Amazon,4,55,220
+210,2026-11-13,Customer 036,London,Noise Cancelling Headphones,Audio,Website,1,120,120
+211,2026-10-24,Customer 064,Glasgow,Ring Light,Video,Amazon,1,40,40
+212,2026-06-08,Customer 025,Manchester,USB-C Hub,Accessories,Retail Partner,5,55,275
+213,2026-11-04,Customer 006,London,Noise Cancelling Headphones,Audio,Amazon,2,120,240
+214,2026-10-12,Customer 017,Bristol,Fitness Tracker,Wearables,Website,1,65,65
+215,2026-12-14,Customer 023,Bristol,Noise Cancelling Headphones,Audio,Website,3,120,360
+216,2026-06-17,Customer 065,Bristol,Mechanical Keyboard,Accessories,Amazon,5,85,425
+217,2026-08-26,Customer 038,Birmingham,Mechanical Keyboard,Accessories,Retail Partner,3,85,255
+218,2026-08-03,Customer 019,Manchester,Bluetooth Speaker,Audio,Website,1,75,75
+219,2026-06-03,Customer 051,Leeds,Smart Watch,Wearables,Website,5,150,750
+220,2026-02-15,Customer 048,London,Noise Cancelling Headphones,Audio,Retail Partner,5,120,600
+221,2026-07-27,Customer 048,London,Noise Cancelling Headphones,Audio,Website,5,120,600
+222,2026-01-20,Customer 072,London,USB-C Hub,Accessories,Amazon,4,55,220
+223,2026-11-03,Customer 060,London,Ring Light,Video,Retail Partner,2,40,80
+224,2026-02-05,Customer 006,London,Noise Cancelling Headphones,Audio,Website,4,120,480
+225,2026-02-04,Customer 031,Manchester,Noise Cancelling Headphones,Audio,Retail Partner,4,120,480
+226,2026-08-12,Customer 070,Glasgow,Mechanical Keyboard,Accessories,Amazon,4,85,340
+227,2026-07-21,Customer 013,Manchester,Ring Light,Video,Amazon,2,40,80
+228,2026-05-02,Customer 048,London,Ring Light,Video,Website,4,40,160
+229,2026-04-28,Customer 047,Bristol,Fitness Tracker,Wearables,Website,4,65,260
+230,2026-11-12,Customer 008,Birmingham,Bluetooth Speaker,Audio,Amazon,5,75,375
+231,2026-02-28,Customer 059,Bristol,Noise Cancelling Headphones,Audio,Website,2,120,240
+232,2026-01-02,Customer 043,Manchester,USB-C Hub,Accessories,Website,5,55,275
+233,2026-04-03,Customer 071,Bristol,Mechanical Keyboard,Accessories,Website,5,85,425
+234,2026-04-11,Customer 019,Manchester,Ring Light,Video,Retail Partner,2,40,80
+235,2026-03-05,Customer 070,Glasgow,Laptop Stand,Accessories,Amazon,3,45,135
+236,2026-11-28,Customer 004,Glasgow,Mechanical Keyboard,Accessories,Website,1,85,85
+237,2026-04-19,Customer 042,London,Laptop Stand,Accessories,Website,3,45,135
+238,2026-01-05,Customer 054,London,Mechanical Keyboard,Accessories,Retail Partner,3,85,255
+239,2026-08-15,Customer 047,Bristol,Wireless Mouse,Accessories,Retail Partner,1,30,30
+240,2026-08-17,Customer 029,Bristol,Ring Light,Video,Retail Partner,1,40,40
+241,2026-05-15,Customer 004,Glasgow,Laptop Stand,Accessories,Website,5,45,225
+242,2026-07-22,Customer 014,Birmingham,Fitness Tracker,Wearables,Amazon,4,65,260
+243,2026-02-11,Customer 078,London,Fitness Tracker,Wearables,Website,1,65,65
+244,2026-05-20,Customer 075,Leeds,Wireless Mouse,Accessories,Retail Partner,2,30,60
+245,2026-10-17,Customer 038,Birmingham,Bluetooth Speaker,Audio,Amazon,4,75,300
+246,2026-07-04,Customer 015,Leeds,Webcam,Video,Retail Partner,5,70,350
+247,2026-07-15,Customer 030,London,Webcam,Video,Amazon,2,70,140
+248,2026-07-14,Customer 013,Manchester,Bluetooth Speaker,Audio,Amazon,4,75,300
+249,2026-11-09,Customer 048,London,Smart Watch,Wearables,Website,3,150,450
+250,2026-02-27,Customer 011,Bristol,Fitness Tracker,Wearables,Website,1,65,65
+251,2026-12-24,Customer 048,London,Smart Watch,Wearables,Website,1,150,150
+252,2026-10-18,Customer 072,London,Webcam,Video,Amazon,1,70,70
+253,2026-06-28,Customer 055,Manchester,Wireless Mouse,Accessories,Retail Partner,4,30,120
+254,2026-10-10,Customer 046,Glasgow,Laptop Stand,Accessories,Website,3,45,135
+255,2026-04-05,Customer 062,Birmingham,Ring Light,Video,Website,5,40,200
+256,2026-09-12,Customer 015,Leeds,Wireless Mouse,Accessories,Amazon,3,30,90
+257,2026-07-28,Customer 072,London,Ring Light,Video,Retail Partner,2,40,80
+258,2026-01-20,Customer 035,Bristol,Ring Light,Video,Website,5,40,200
+259,2026-12-25,Customer 040,Glasgow,Mechanical Keyboard,Accessories,Amazon,3,85,255
+260,2026-03-28,Customer 019,Manchester,Bluetooth Speaker,Audio,Retail Partner,1,75,75
+261,2026-03-24,Customer 004,Glasgow,Smart Watch,Wearables,Website,1,150,150
+262,2026-07-14,Customer 059,Bristol,Webcam,Video,Amazon,2,70,140
+263,2026-05-24,Customer 042,London,Mechanical Keyboard,Accessories,Retail Partner,3,85,255
+264,2026-01-05,Customer 021,Leeds,Ring Light,Video,Retail Partner,1,40,40
+265,2026-05-15,Customer 055,Manchester,Laptop Stand,Accessories,Amazon,1,45,45
+266,2026-07-09,Customer 028,Glasgow,Ring Light,Video,Retail Partner,4,40,160
+267,2026-07-04,Customer 037,Manchester,Wireless Mouse,Accessories,Retail Partner,3,30,90
+268,2026-09-22,Customer 040,Glasgow,Ring Light,Video,Website,4,40,160
+269,2026-10-02,Customer 001,Manchester,USB-C Hub,Accessories,Website,4,55,220
+270,2026-03-25,Customer 033,Leeds,Noise Cancelling Headphones,Audio,Amazon,2,120,240
+271,2026-01-16,Customer 056,Birmingham,Bluetooth Speaker,Audio,Website,1,75,75
+272,2026-09-23,Customer 030,London,Mechanical Keyboard,Accessories,Retail Partner,4,85,340
+273,2026-02-13,Customer 006,London,Webcam,Video,Amazon,3,70,210
+274,2026-02-28,Customer 041,Bristol,Laptop Stand,Accessories,Retail Partner,4,45,180
+275,2026-07-23,Customer 054,London,Smart Watch,Wearables,Amazon,5,150,750
+276,2026-01-11,Customer 022,Glasgow,Wireless Mouse,Accessories,Retail Partner,4,30,120
+277,2026-02-14,Customer 014,Birmingham,Fitness Tracker,Wearables,Website,3,65,195
+278,2026-07-17,Customer 011,Bristol,Smart Watch,Wearables,Amazon,5,150,750
+279,2026-04-11,Customer 022,Glasgow,Noise Cancelling Headphones,Audio,Website,3,120,360
+280,2026-09-17,Customer 025,Manchester,Webcam,Video,Amazon,1,70,70
+281,2026-04-04,Customer 019,Manchester,Bluetooth Speaker,Audio,Amazon,2,75,150
+282,2026-10-05,Customer 010,Glasgow,USB-C Hub,Accessories,Website,2,55,110
+283,2026-10-25,Customer 075,Leeds,Fitness Tracker,Wearables,Amazon,4,65,260
+284,2026-06-28,Customer 041,Bristol,Ring Light,Video,Website,5,40,200
+285,2026-08-15,Customer 039,Leeds,Fitness Tracker,Wearables,Amazon,1,65,65
+286,2026-06-17,Customer 010,Glasgow,Ring Light,Video,Amazon,1,40,40
+287,2026-01-02,Customer 048,London,Fitness Tracker,Wearables,Amazon,4,65,260
+288,2026-10-20,Customer 065,Bristol,Wireless Mouse,Accessories,Amazon,1,30,30
+289,2026-09-26,Customer 006,London,Fitness Tracker,Wearables,Amazon,5,65,325
+290,2026-06-20,Customer 061,Manchester,Ring Light,Video,Retail Partner,2,40,80
+291,2026-08-04,Customer 044,Birmingham,Mechanical Keyboard,Accessories,Retail Partner,1,85,85
+292,2026-11-06,Customer 006,London,Wireless Mouse,Accessories,Website,5,30,150
+293,2026-09-17,Customer 079,Manchester,Fitness Tracker,Wearables,Website,4,65,260
+294,2026-05-13,Customer 053,Bristol,Bluetooth Speaker,Audio,Amazon,3,75,225
+295,2026-11-21,Customer 043,Manchester,Ring Light,Video,Website,1,40,40
+296,2026-09-22,Customer 050,Birmingham,Bluetooth Speaker,Audio,Amazon,1,75,75
+297,2026-03-11,Customer 011,Bristol,Noise Cancelling Headphones,Audio,Retail Partner,5,120,600
+298,2026-05-21,Customer 051,Leeds,Mechanical Keyboard,Accessories,Website,3,85,255
+299,2026-05-18,Customer 049,Manchester,Ring Light,Video,Retail Partner,1,40,40
+300,2026-11-23,Customer 068,Birmingham,Bluetooth Speaker,Audio,Website,2,75,150
+301,2026-06-01,Customer 047,Bristol,Smart Watch,Wearables,Amazon,5,150,750
+302,2026-06-25,Customer 063,Leeds,Mechanical Keyboard,Accessories,Website,2,85,170
+303,2026-03-03,Customer 038,Birmingham,USB-C Hub,Accessories,Website,2,55,110
+304,2026-12-17,Customer 005,Bristol,Webcam,Video,Retail Partner,5,70,350
+305,2026-03-20,Customer 049,Manchester,Bluetooth Speaker,Audio,Website,5,75,375
+306,2026-12-25,Customer 080,Birmingham,Mechanical Keyboard,Accessories,Website,2,85,170
+307,2026-07-12,Customer 031,Manchester,Fitness Tracker,Wearables,Amazon,1,65,65
+308,2026-12-26,Customer 058,Glasgow,Ring Light,Video,Website,3,40,120
+309,2026-05-26,Customer 061,Manchester,Webcam,Video,Website,2,70,140
+310,2026-08-15,Customer 037,Manchester,Bluetooth Speaker,Audio,Amazon,5,75,375
+311,2026-07-06,Customer 026,Birmingham,Webcam,Video,Retail Partner,5,70,350
+312,2026-01-21,Customer 062,Birmingham,Mechanical Keyboard,Accessories,Amazon,3,85,255
+313,2026-12-28,Customer 067,Manchester,Webcam,Video,Website,1,70,70
+314,2026-03-09,Customer 058,Glasgow,Noise Cancelling Headphones,Audio,Retail Partner,1,120,120
+315,2026-02-08,Customer 058,Glasgow,Mechanical Keyboard,Accessories,Amazon,4,85,340
+316,2026-01-13,Customer 065,Bristol,Laptop Stand,Accessories,Amazon,4,45,180
+317,2026-02-12,Customer 029,Bristol,USB-C Hub,Accessories,Website,4,55,220
+318,2026-12-21,Customer 043,Manchester,Bluetooth Speaker,Audio,Website,1,75,75
+319,2026-05-27,Customer 061,Manchester,Mechanical Keyboard,Accessories,Retail Partner,1,85,85
+320,2026-08-20,Customer 001,Manchester,Mechanical Keyboard,Accessories,Website,4,85,340
+321,2026-04-27,Customer 020,Birmingham,Laptop Stand,Accessories,Retail Partner,3,45,135
+322,2026-07-04,Customer 037,Manchester,Ring Light,Video,Website,5,40,200
+323,2026-01-08,Customer 054,London,Noise Cancelling Headphones,Audio,Retail Partner,1,120,120
+324,2026-02-04,Customer 064,Glasgow,Ring Light,Video,Retail Partner,4,40,160
+325,2026-11-17,Customer 074,Birmingham,Webcam,Video,Website,1,70,70
+326,2026-07-01,Customer 079,Manchester,Mechanical Keyboard,Accessories,Amazon,3,85,255
+327,2026-07-06,Customer 011,Bristol,USB-C Hub,Accessories,Retail Partner,5,55,275
+328,2026-09-18,Customer 065,Bristol,Bluetooth Speaker,Audio,Retail Partner,1,75,75
+329,2026-07-28,Customer 061,Manchester,Webcam,Video,Website,1,70,70
+330,2026-05-24,Customer 003,Leeds,Smart Watch,Wearables,Amazon,3,150,450
+331,2026-04-24,Customer 014,Birmingham,Wireless Mouse,Accessories,Retail Partner,3,30,90
+332,2026-01-12,Customer 070,Glasgow,Bluetooth Speaker,Audio,Amazon,2,75,150
+333,2026-12-16,Customer 024,London,Mechanical Keyboard,Accessories,Website,4,85,340
+334,2026-01-10,Customer 026,Birmingham,Wireless Mouse,Accessories,Website,4,30,120
+335,2026-06-10,Customer 066,London,USB-C Hub,Accessories,Amazon,1,55,55
+336,2026-05-02,Customer 025,Manchester,Webcam,Video,Amazon,4,70,280
+337,2026-11-11,Customer 035,Bristol,Bluetooth Speaker,Audio,Website,1,75,75
+338,2026-07-24,Customer 057,Leeds,Bluetooth Speaker,Audio,Amazon,4,75,300
+339,2026-08-23,Customer 064,Glasgow,Bluetooth Speaker,Audio,Amazon,2,75,150
+340,2026-02-24,Customer 055,Manchester,Webcam,Video,Website,3,70,210
+341,2026-03-18,Customer 038,Birmingham,Smart Watch,Wearables,Amazon,5,150,750
+342,2026-06-22,Customer 038,Birmingham,Wireless Mouse,Accessories,Amazon,1,30,30
+343,2026-12-14,Customer 022,Glasgow,Fitness Tracker,Wearables,Retail Partner,5,65,325
+344,2026-08-02,Customer 046,Glasgow,Fitness Tracker,Wearables,Retail Partner,3,65,195
+345,2026-11-26,Customer 008,Birmingham,Smart Watch,Wearables,Website,3,150,450
+346,2026-09-26,Customer 021,Leeds,Smart Watch,Wearables,Website,3,150,450
+347,2026-11-26,Customer 057,Leeds,Mechanical Keyboard,Accessories,Website,5,85,425
+348,2026-04-25,Customer 047,Bristol,Mechanical Keyboard,Accessories,Amazon,1,85,85
+349,2026-01-20,Customer 020,Birmingham,Smart Watch,Wearables,Retail Partner,5,150,750
+350,2026-06-15,Customer 010,Glasgow,Fitness Tracker,Wearables,Retail Partner,3,65,195
+351,2026-06-13,Customer 041,Bristol,Mechanical Keyboard,Accessories,Retail Partner,5,85,425
+352,2026-02-01,Customer 024,London,Noise Cancelling Headphones,Audio,Amazon,2,120,240
+353,2026-09-04,Customer 034,Glasgow,Webcam,Video,Amazon,4,70,280
+354,2026-10-10,Customer 063,Leeds,Fitness Tracker,Wearables,Website,2,65,130
+355,2026-02-15,Customer 023,Bristol,Wireless Mouse,Accessories,Retail Partner,2,30,60
+356,2026-11-28,Customer 041,Bristol,Fitness Tracker,Wearables,Retail Partner,1,65,65
+357,2026-09-18,Customer 038,Birmingham,Bluetooth Speaker,Audio,Amazon,1,75,75
+358,2026-06-17,Customer 029,Bristol,Mechanical Keyboard,Accessories,Website,2,85,170
+359,2026-04-26,Customer 064,Glasgow,USB-C Hub,Accessories,Website,2,55,110
+360,2026-10-12,Customer 060,London,Bluetooth Speaker,Audio,Retail Partner,5,75,375
